@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
 
       - name: Set up uv
-        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
         with:
           enable-cache: true
           version: "latest"
@@ -67,7 +67,7 @@ jobs:
           docker compose -f docker-compose.yml -f docker-compose.prod.yml config --quiet
 
       - name: Checkov Compose Security Scan
-        uses: bridgecrewio/checkov-action@3f0caf0c3aa9f56ade6b49f6e60b63aaeafb75a3
+        uses: bridgecrewio/checkov-action@b17b606d6ec72bb8ba5721ad5b7e340b80a9fc39
         with:
           args: -f docker-compose.yml -f docker-compose.prod.yml
           framework: yaml
