@@ -79,7 +79,7 @@ repos:
           - "@commitlint/config-conventional"
 
   - repo: https://github.com/bridgecrewio/checkov
-    rev: 286946086f105c8edee1d9968823671da17b7242  # frozen: 3.4.6
+    rev: a8ee1c49faec5e324ddf27afb1a7d37a33d109e1  # frozen: 3.4.11
     hooks:
       - id: checkov
         name: Checkov Docker Compose Lint
